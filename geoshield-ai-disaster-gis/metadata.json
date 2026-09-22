@@ -1,0 +1,6 @@
+{
+  "name": "GeoShield-AI Disaster GIS",
+  "description": "Integrated Multi-Modal Rainfall Nowcasting, Hyper-Local Inundation, and Soil Vulnerability Early Warning System (MoES / IMD SIH26071).",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

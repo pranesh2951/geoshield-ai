@@ -1,0 +1,6 @@
+{
+  "name": "GeoShield-AI - Inundation & Nowcast Command Center",
+  "description": "High-fidelity hydrological simulation, radar nowcasting, 3D inundation twin, Monte Carlo risk, and CAP alert command dashboard for Ministry of Earth Sciences / IMD (SIH26071).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
